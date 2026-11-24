@@ -27,9 +27,9 @@
 
 | Temperatura | Resposta 1 | Resposta 2 | Resposta 3 |
 | :- | :- | :- | :- |
-| 0 | | | |
-| 0.8 | | | |
-| 1.5 | | | |
+| 0 | Inconvençament | Il·lustració | Responsabilitat |
+| 0.8 | Abastament | Observació | Inconvençament |
+| 1.5 | Il·lustració | Il·lustració | Estratègia |
 
 ## Segona prova: una pregunta amb una sola resposta
 
@@ -43,8 +43,8 @@
 
 | Temperatura | Resposta 1 | Resposta 2 | Resposta 3 |
 | :- | :- | :- | :- |
-| 0 | | | |
-| 1.5 | | | |
+| 0 | París | París | París |
+| 1.5 |París | París | París |
 
 ## Preguntes
 

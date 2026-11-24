@@ -86,9 +86,22 @@ Deseu l'script `lab.py` a l'arrel del repositori (no en aquesta carpeta).
 
 1. Quants intents us han calgut? Quins errors ha comès el model (nom del model, paràmetres, lectura dels arguments...) i com els heu resolt?
 
-   **Resposta:**
+   Vaig tenir com 8 intents
+   
+   1. Quan no passo cap argument, en lloc de mostrar una ajuda, em llança un error per consola i termina el programa.
+
+   2. El valor per defecte en --temperature va posar el 0.8 en lloc d'1
+
+   3. Manca de neteja en el text de resposta.
+
+   4. Format de sortida incorrecte
+
+   Per resoldre, vaig descriure els errors a Ollama que va fer.
+   
+
+
 
 2. Heu llegit el codi abans d'executar-lo? Per què és important entendre el que s'executa a l'ordinador, encara que l'hagi escrit un model?
 
-   **Resposta:**
+   **Resposta:** És molt important entendre el que s'executa al nostre ordinador perquè un model d'IA pot cometre errors silenciosos que donen resultats falsos (com va canviar la temperatura per defecte), pot crear bucles que saturin la memòria o el processador, o fins i tot incloure instruccions que esborrin o modifiquin fitxers del nostre sistema.
 

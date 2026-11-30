@@ -22,17 +22,20 @@
 
 1. Què passa amb la resposta quan `num_predict` és 20?
 
-   **Resposta:**
+   **Resposta:** La resposta es talla quan arriba els 20 tokens, sense completar la resposta.
 
 2. Compareu el començament de la resposta amb `num_predict` 200 i sense límit. El model «sap» que té un límit o simplement es talla? Com aconseguiríeu una resposta curta però completa?
 
-   **Resposta:**
+   **Resposta:** El començament són exactament similars. Això ens demostra que el model no sap que té un limit de tokens, ja que simplemente genera el text amb normalitat i sobtadament talla quan no hi ha tokens. Y per aconseguir una resposta curta, sería simplement demanar el prompt que sigui curt la frase.
 
 3. El valor d'`eval_count` coincideix amb el nombre de paraules? Per què creieu que no?
 
-   **Resposta:**
+   **Resposta:** No coincideix, sempre hi ha més tokens que paraules. Perquè el model divideix les paraules llargues en trossos més petits i també compta com a tokens els accents, les comes, els punts i els espais.
 
 4. En quin cas us interessaria limitar els tokens d'una resposta (cost, temps, interfície)?
 
-   **Resposta:**
+   **Resposta:** Cost: Per gastar menys diners si fem servir una IA de pagament que cobra per cada token.
+
+
+
 

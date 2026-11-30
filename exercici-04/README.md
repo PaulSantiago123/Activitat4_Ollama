@@ -26,18 +26,18 @@
 
 | Llavor (seed) | Nom 1 | Nom 2 | Nom 3 | Són iguals? |
 | :- | :- | :- | :- | :- |
-| Cap (aleatòria) | | | | |
-| 42 | | | | |
+| Cap (aleatòria) | Simbiòtica de les Cèl·lules Binàries | Simbiòtica de les Constel·lacions Binàries | Simbiòtica de la Lluminositat Quàntica | No |
+| 42 | Sinestesia Visual Quantitzada | Sinestesia Visual Quantitzada | Sinestesia Visual Quantitzada | Sí |
 
 ## Preguntes
 
 1. Quan la llavor és la mateixa, els tres noms són iguals o diferents? Proveu ara una altra llavor (per exemple, `--seed 43`): surt el mateix nom?
 
-   **Resposta:**
+   **Resposta:** Quan la llavor és la mateixa, els tres noms són exactament iguals (Sinestesia Visual Quantitzada), tot i que la temperatura sigui alta. No obstant això, si canvio la llavor a --seed 43, surt un nom diferent (Sintaxi de Nebulació Quàntca), però també es repeteix igual les tres vegades.
 
 2. Penseu en una situació en què voldríeu obtenir exactament la mateixa resposta dues vegades (per exemple, per trobar un error en un programa). Quina?
 
-   **Resposta:**
+   **Resposta:** Quan estic provant o millorant un prompt i vull veure si el meu canvi funciona millor sense que l'atzar hi interfereixi, o quan vull reproduir un error que li ha sortit a un usuari.
 
 3. Compareu els vostres noms amb els d'una altra persona de la classe que hagi fet servir la mateixa llavor. Són iguals? Per què creieu que pot passar?
 

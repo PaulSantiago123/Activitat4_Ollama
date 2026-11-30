@@ -86,17 +86,18 @@ Deseu l'script `lab.py` a l'arrel del repositori (no en aquesta carpeta).
 
 1. Quants intents us han calgut? Quins errors ha comès el model (nom del model, paràmetres, lectura dels arguments...) i com els heu resolt?
 
-   Vaig tenir com 8 intents
-   
-   1. Quan no passo cap argument, en lloc de mostrar una ajuda, em llança un error per consola i termina el programa.
+Aquí tens l'opció 2 redactada en primera persona del singular perquè l'enganxis directament al teu `README.md`:
 
-   2. El valor per defecte en --temperature va posar el 0.8 en lloc d'1
+ Em van caldre uns **8 intents** fins a obtenir la versió funcional de `lab.py`. Els principals errors que va cometre el model (`gemma3:4b`) van ser:
 
-   3. Manca de neteja en el text de resposta.
-
-   4. Format de sortida incorrecte
-
-   Per resoldre, vaig descriure els errors a Ollama que va fer.
+  1. **Lectura d'arguments:** Si executava `python lab.py` sense arguments, `argparse` llançava un error en lloc de mostrar l'ajuda. En intentar arreglar-ho, el model va col·locar un `return` fora de la funció `main()` (provocant un `SyntaxError`) i més tard el va posar després dels `print`, mostrant `Prompt: None`.
+  
+  2. **Paràmetres del model:** Va posar `0.8` com a valor per defecte de `--temperature` en lloc d'`1.0` (copiant-ho de l'exemple) i, en alguns intents, va afegir el paràmetre `num_predict` dins d'`options`, tallant les respostes a uns pocs tokens o recorrent el text lletra per lletra.
+  
+  3. **Format i neteja:** No aplicava `.strip()` a `r["response"]` per eliminar salts de línia sobrants i afegia text o salts de línia extra que no coincidien amb el format demanat.
+ 
+ 
+ **Com els vaig resoldre:** Sense editar el codi manualment, vaig anar analitzant cada versió i descrivint al model els errors exactes.
    
 
 
